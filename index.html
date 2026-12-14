@@ -44,6 +44,13 @@ button,input{font:inherit;color:inherit}
 <link rel="icon" href="img/icon.png?v=8"><link rel="apple-touch-icon" href="img/icon.png?v=8">
 </head>
 <body>
+<div id="movedBar" hidden style="background:#e3342f;color:#fff;padding:16px 18px;text-align:center;font-family:Barlow,system-ui,sans-serif;position:relative;z-index:50">
+ <div style="font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:900;font-style:italic;font-size:30px;text-transform:uppercase;line-height:1">We moved!</div>
+ <div style="font-size:16px;margin:6px 0 12px">This page isn't updated anymore. Training, PRs and today's run are on the new RXC app, and it remembers your name.</div>
+ <a href="https://tinyurl.com/RoughridersXCTF" target="_blank" rel="noopener" style="display:inline-block;background:#fff;color:#c4161c;font-weight:800;font-size:18px;padding:12px 22px;border-radius:6px;text-decoration:none">Open the new RXC app →</a>
+ <div style="font-size:14px;margin-top:10px;opacity:.95">New link: <b>tinyurl.com/RoughridersXCTF</b>. Delete your old home-screen icon and add the new one.</div>
+</div>
+<script>if(!/github\.io$/.test(location.hostname)&&!/^(localhost|127\.0\.0\.1)?$/.test(location.hostname))document.getElementById('movedBar').hidden=false</script>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="crest" viewBox="0 0 120 140"><path d="M60 4 L112 20 V66 C112 102 88 124 60 136 C32 124 8 102 8 66 V20 Z" fill="#fff"/><path d="M60 12 L104 26 V66 C104 97 84 116 60 127 C36 116 16 97 16 66 V26 Z" fill="var(--red2)"/><path d="M16 84 C40 74 80 74 104 84" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><path d="M20 96 C42 87 78 87 100 96" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><text x="60" y="80" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="64" fill="#fff">R</text><text x="60" y="114" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="13" letter-spacing="1" fill="#fff">XC · TF</text></symbol></defs></svg>
 <style>
