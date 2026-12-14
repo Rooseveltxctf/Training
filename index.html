@@ -1237,7 +1237,7 @@ document.getElementById('coach').addEventListener('input',e=>{const t=e.target;i
 document.getElementById('coach').addEventListener('click',e=>{const b=e.target.closest('#czSeg button');if(!b)return;czGrp=b.dataset.g;document.querySelectorAll('#czSeg button').forEach(x=>x.setAttribute('aria-pressed',x===b));czChart()});
 window.addEventListener('beforeunload',e=>{if(czDirty||czSaving){e.preventDefault();e.returnValue=''}});
 (async()=>{try{const u=window.claude&&window.claude.use?await window.claude.use('user'):null;czOwner=u?!!(await u.isOwner()):false}catch(e){czOwner=false}
- document.getElementById('navCoach').hidden=!czOwner;
+ document.getElementById('navCoach').hidden=!czOwner;if(czOwner){const mb=document.getElementById('movedBar');if(mb)mb.hidden=true}
  if(!czOwner){if(view==='coach')renderCoach();return}
  try{czDb=await window.claude.use('db')}catch(e){czDb=null}
  if(!czDb){renderCoach();return}
