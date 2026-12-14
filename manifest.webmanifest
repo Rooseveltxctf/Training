@@ -1,6 +1,6 @@
 {
  "name": "Roosevelt Distance Training",
- "short_name": "RXC",
+ "short_name": "RXC/TF",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
