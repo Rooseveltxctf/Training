@@ -1074,7 +1074,7 @@ const wkN=l=>{const m=/Week (\d+)/.exec(l);return m?m[1]:''};
 const lanes=document.getElementById('lanes'),grp=document.getElementById('group');
 lanes.innerHTML=GROUPS.map(g=>`<a href="#${hashOf(g.id)}" data-id="${esc(g.id)}"><b>${esc(g.id)}</b><span>${g.ath.length} ${g.ath.length===1?'athlete':'athletes'}</span></a>`).join('');
 document.getElementById('names').innerHTML=GROUPS.flatMap(g=>g.ath).map(n=>`<option value="${esc(n)}">`).join('');
-{const s=new Date(...START);document.getElementById('weekline').textContent=`Offseason training starts Monday, ${dlab(s)}. Find your name to see your group, your paces, this week's runs and the key workouts.`}
+{const s=new Date(...START),now=new Date(),wk=Math.floor((now-s)/(7*864e5))+1;document.getElementById('weekline').textContent=(wk>=1?`Week ${wk} of offseason training. `:`Offseason training starts Monday, ${dlab(s)}. `)+`Find your name to see your group, your paces, this week's runs and the key workouts.`}
 
 {const a=new Date(...PHASES[0][1]),z=new Date(...SEASON_END),sp=z-a,now=new Date();now.setHours(0,0,0,0);
  const segs=PHASES.map((p,i)=>{const s0=new Date(...p[1]),s1=i<PHASES.length-1?new Date(...PHASES[i+1][1]):z;return [p[0],s0,s1]});
